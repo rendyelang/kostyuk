@@ -54,7 +54,7 @@ export function Register() {
           </Link>
           {" · "}
           <Link to="/" className="text-kostyuk-primary hover:underline">
-            Back to Dashboard
+            Back to Landing Page
           </Link>
         </>
       }
@@ -62,54 +62,19 @@ export function Register() {
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="space-y-2">
           <Label htmlFor="name">Name</Label>
-          <Input
-            id="name"
-            required
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder="Your full name"
-            className="h-11 rounded-xl bg-white/70"
-            disabled={busy}
-          />
+          <Input id="name" required value={name} onChange={(e) => setName(e.target.value)} placeholder="Your full name" className="h-11 rounded-xl bg-white/70" disabled={busy} />
         </div>
         <div className="space-y-2">
           <Label htmlFor="email">Email</Label>
-          <Input
-            id="email"
-            type="email"
-            required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="you@example.com"
-            className="h-11 rounded-xl bg-white/70"
-            disabled={busy}
-          />
+          <Input id="email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" className="h-11 rounded-xl bg-white/70" disabled={busy} />
         </div>
         <div className="space-y-2">
           <Label htmlFor="password">Password</Label>
-          <Input
-            id="password"
-            type="password"
-            required
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            placeholder="At least 8 characters"
-            className="h-11 rounded-xl bg-white/70"
-            disabled={busy}
-          />
+          <Input id="password" type="password" required value={password} onChange={(e) => setPassword(e.target.value)} placeholder="At least 8 characters" className="h-11 rounded-xl bg-white/70" disabled={busy} />
         </div>
         <div className="space-y-2">
           <Label htmlFor="confirm">Confirm Password</Label>
-          <Input
-            id="confirm"
-            type="password"
-            required
-            value={confirm}
-            onChange={(e) => setConfirm(e.target.value)}
-            placeholder="Re-enter your password"
-            className="h-11 rounded-xl bg-white/70"
-            disabled={busy}
-          />
+          <Input id="confirm" type="password" required value={confirm} onChange={(e) => setConfirm(e.target.value)} placeholder="Re-enter your password" className="h-11 rounded-xl bg-white/70" disabled={busy} />
         </div>
         {error && <p className="text-sm text-danger">{error}</p>}
         <Button type="submit" className="h-11 w-full rounded-xl" disabled={busy}>
