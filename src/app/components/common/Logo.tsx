@@ -6,7 +6,7 @@ export function Logo({ className, showText = true }: { className?: string; showT
       <img src="/kostyuk-logo.png" alt="Kostyuk Logo" className="h-9 lg:h-11 w-auto object-contain" />
       {showText && (
         <span className="text-xl tracking-tight text-slate-900" style={{ fontFamily: "var(--font-heading)", fontWeight: 700 }}>
-          Kostyuk
+          KostYuk
         </span>
       )}
     </div>
