@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build Output / Dist
+dist/
+dist-ssr/
+*.local
+
+# Cache & Temporary Files
+.vite/
+.eslintcache
+*.tsbuildinfo
+coverage/
+
+# Environment Variables & Secrets (Sangat Penting!)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# System Files (Windows / macOS)
+.DS_Store
+Thumbs.db
+ehthumbs.db
